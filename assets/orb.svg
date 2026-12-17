@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220">
+  <defs>
+    <radialGradient id="c" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="0.55" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <style>
+      .o { transform-origin: 110px 110px; }
+      .core { animation: br 3s ease-in-out infinite; } @keyframes br { 0%,100% { transform: scale(.9); } 50% { transform: scale(1.05); } }
+      .r { fill: none; stroke-width: 2.5; filter: url(#g); }
+      .a { stroke: #22d3ee; stroke-dasharray: 46 16; animation: sp 9s linear infinite; }
+      .b { stroke: #a78bfa; stroke-dasharray: 10 12; animation: sp 6s linear infinite reverse; }
+      .c { stroke: #f472b6; stroke-dasharray: 80 40; animation: sp 13s linear infinite; }
+      @keyframes sp { to { transform: rotate(360deg); } }
+      .orbit { animation: sp 5s linear infinite; } .orbit.s { animation-duration: 8s; animation-direction: reverse; }
+      .t { font: 800 42px 'Segoe UI', Inter, Arial, sans-serif; fill: #fff; filter: url(#g); }
+      .s2 { font: 600 11px 'Consolas', monospace; fill: #67e8f9; letter-spacing: 2px; }
+    </style>
+  </defs>
+  <circle class="o core" cx="110" cy="110" r="78" fill="url(#c)"/>
+  <circle class="o r c" cx="110" cy="110" r="96"/>
+  <circle class="o r a" cx="110" cy="110" r="78"/>
+  <circle class="o r b" cx="110" cy="110" r="62"/>
+  <g class="o orbit"><circle cx="110" cy="14" r="6" fill="#22d3ee" filter="url(#g)"/></g>
+  <g class="o orbit s"><circle cx="206" cy="110" r="5" fill="#f472b6" filter="url(#g)"/></g>
+  <text class="t" x="110" y="104" text-anchor="middle" dominant-baseline="central">AI</text>
+  <text class="s2" x="110" y="138" text-anchor="middle">DEVELOPER</text>
+</svg>
