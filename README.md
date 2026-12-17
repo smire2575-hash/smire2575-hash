@@ -62,8 +62,8 @@ I'm **Saciid Mire**, an **AI Developer** from **Mogadishu, Somalia** 🇸🇴. I
 
 | | Project | What it is |
 |:-:|---|---|
-| 🎬 | **Flow AI Saciid** · [Live](https://new-google-flow-production.up.railway.app/) | AI video & image studio: write a prompt and generate images with AI, with projects, scene builder, credits and an admin panel |
-| 🎓 | **[EduSaaS](https://github.com/smire2575-hash/sms-school-managament-system)** · [Live](https://edusaas-school-system-production.up.railway.app/school/dashboard) | Multi-school management SaaS: exams, quizzes, attendance, lessons, chat with live calls, finance; English, Somali and Arabic |
+| 🎬 | **[Flow AI Saciid](https://new-google-flow-production.up.railway.app/)** · 🌐 Live | AI video & image studio: write a prompt and generate images with AI, with projects, scene builder, credits and an admin panel |
+| 🎓 | **[EduSaaS](https://edusaas-school-system-production.up.railway.app/school/dashboard)** · 🌐 Live | Multi-school management SaaS: exams, quizzes, attendance, lessons, chat with live calls, finance; English, Somali and Arabic |
 | 🏗️ | **[Construction CMS](https://github.com/smire2575-hash/construction-cms)** | Content management system (CMS) for construction, built with JavaScript |
 
 <img src="assets/headings/en-04.svg" alt="📊 GitHub Stats" height="76">
