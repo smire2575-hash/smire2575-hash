@@ -1,3 +1,12 @@
+<div align="right">
+
+<img src="assets/cms/lang/invite.svg" alt="Read this page in your language. اقرأ هذه الصفحة بلغتك. Boggan ku aqri luqaddaada" width="380"><br>
+<a href="https://github.com/smire2575-hash"><img src="assets/cms/lang/en-on.svg" alt="English" height="38"></a>
+<a href="https://github.com/smire2575-hash/smire2575-hash/blob/main/README.ar.md"><img src="assets/cms/lang/ar.svg" alt="العربية" height="38"></a>
+<a href="https://github.com/smire2575-hash/smire2575-hash/blob/main/README.so.md"><img src="assets/cms/lang/so.svg" alt="Soomaali" height="38"></a>
+
+</div>
+
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=smire2575-hash&style=flat&color=012155&label=Profile+views" alt="Profile views">
