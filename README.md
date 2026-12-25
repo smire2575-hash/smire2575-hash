@@ -89,8 +89,6 @@ I'm **Saciid Mire**, an **AI Developer** from **Mogadishu, Somalia** 🇸🇴. I
 - 🚀 I deploy and run my projects live in the cloud on **Railway**
 - 🌱 Always learning: AI agents, LLM APIs and modern web technology
 
-<picture><img src="assets/cms/build.svg" alt="How I build: design, build, launch. Languages in my public projects: JavaScript, PLpgSQL, HTML and PHP" width="100%"></picture>
-
 <picture><img src="assets/cms/h-stack.svg" alt="Tech stack" width="100%"></picture>
 
 <div align="center">
@@ -138,6 +136,10 @@ I'm **Saciid Mire**, an **AI Developer** from **Mogadishu, Somalia** 🇸🇴. I
 <picture><img src="assets/cms/h-activity.svg" alt="My activity" width="100%"></picture>
 
 <picture><img src="assets/cms/snake.svg" alt="A snake eats the squares of the days I worked, August to 25 December 2026" width="100%"></picture>
+
+<picture><img src="assets/cms/time.svg" alt="How I spend my time: my contributions on each day of December 2026, and my commits by project: construction 62%, school 30%, profile 8%" width="100%"></picture>
+
+<picture><img src="assets/cms/numbers.svg" alt="My GitHub in numbers on 25 December 2026: 232 contributions in the last year, a 5 day streak, 52 on the busiest day, commits by hour and the languages I use" width="100%"></picture>
 
 <div align="center">
 

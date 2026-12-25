@@ -89,8 +89,6 @@
 - 🚀 أنشر مشاريعي وأشغّلها على السحابة عبر **Railway**
 - 🌱 أتعلم دائمًا: وكلاء الذكاء الاصطناعي وواجهات LLM وتقنيات الويب الحديثة
 
-<picture><img src="assets/cms/ar/build.svg" alt="كيف أبني: التصميم، البناء، الإطلاق. لغات البرمجة: JavaScript و PLpgSQL و HTML و PHP" width="100%"></picture>
-
 <picture><img src="assets/cms/ar/h-stack.svg" alt="التقنيات التي أستخدمها" width="100%"></picture>
 
 <div align="center">
@@ -138,6 +136,10 @@
 <picture><img src="assets/cms/ar/h-activity.svg" alt="نشاطي" width="100%"></picture>
 
 <picture><img src="assets/cms/ar/snake.svg" alt="ثعبان يأكل مربعات أيام عملي، من أغسطس إلى 25 ديسمبر 2026" width="100%"></picture>
+
+<picture><img src="assets/cms/ar/time.svg" alt="كيف أقضي وقتي: المساهمات اليومية في ديسمبر 2026، ومساهماتي حسب المشروع: البناء 62%، المدارس 30%، الملف الشخصي 8%" width="100%"></picture>
+
+<picture><img src="assets/cms/ar/numbers.svg" alt="حسابي على GitHub بالأرقام في 25 ديسمبر 2026: 232 مساهمة في آخر سنة، 5 أيام متتالية، و52 في أكثر يوم نشاطًا" width="100%"></picture>
 
 <div align="center">
 
