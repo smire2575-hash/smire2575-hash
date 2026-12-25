@@ -1,12 +1,12 @@
 <div align="right">
 
-<img src="assets/cms/lang/invite.svg" alt="Read this page in your language. اقرأ هذه الصفحة بلغتك. Boggan ku aqri luqaddaada" width="380"><br>
+<picture><img src="assets/cms/lang/invite.svg" alt="Read this page in your language. اقرأ هذه الصفحة بلغتك. Boggan ku aqri luqaddaada" width="380"></picture><br>
 <a href="https://github.com/smire2575-hash"><img src="assets/cms/lang/en.svg" alt="English" height="38"></a>
 <a href="https://github.com/smire2575-hash/smire2575-hash/blob/main/README.ar.md"><img src="assets/cms/lang/ar.svg" alt="العربية" height="38"></a>
 <a href="https://github.com/smire2575-hash/smire2575-hash/blob/main/README.so.md"><img src="assets/cms/lang/so-on.svg" alt="Soomaali" height="38"></a>
 
 <details>
-<summary><img src="assets/cms/lang/all.svg" alt="All languages of the world: 249" height="38"></summary>
+<summary><picture><img src="assets/cms/lang/all.svg" alt="All languages of the world: 249" height="38"></picture></summary>
 <p align="left">🌍 <b><a href="https://github.com/smire2575-hash" title="English">English</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=zh-CN&amp;_x_tr_hl=zh-CN" title="Chinese (Simplified)">简体中文</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=hi&amp;_x_tr_hl=hi" title="Hindi">हिन्दी</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=es&amp;_x_tr_hl=es" title="Spanish">Español</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=fr&amp;_x_tr_hl=fr" title="French">Français</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/smire2575-hash/smire2575-hash/blob/main/README.ar.md" title="Arabic">العربية</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=bn&amp;_x_tr_hl=bn" title="Bengali">বাংলা</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=pt&amp;_x_tr_hl=pt" title="Portuguese (Brazil)">Português (Brasil)</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=ru&amp;_x_tr_hl=ru" title="Russian">Русский</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=ur&amp;_x_tr_hl=ur" title="Urdu">اردو</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=id&amp;_x_tr_hl=id" title="Indonesian">Indonesia</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=de&amp;_x_tr_hl=de" title="German">Deutsch</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=ja&amp;_x_tr_hl=ja" title="Japanese">日本語</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=sw&amp;_x_tr_hl=sw" title="Swahili">Kiswahili</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=tr&amp;_x_tr_hl=tr" title="Turkish">Türkçe</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=vi&amp;_x_tr_hl=vi" title="Vietnamese">Tiếng Việt</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=ko&amp;_x_tr_hl=ko" title="Korean">한국어</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=fa&amp;_x_tr_hl=fa" title="Persian">فارسی</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=it&amp;_x_tr_hl=it" title="Italian">Italiano</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=am&amp;_x_tr_hl=am" title="Amharic">አማርኛ</a></b> &nbsp;·&nbsp; <b><a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=om&amp;_x_tr_hl=om" title="Oromo">Oromoo</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/smire2575-hash/smire2575-hash/blob/main/README.so.md" title="Somali">Soomaali</a></b></p>
 <p align="left"><b>A</b> &nbsp;<a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=ab&amp;_x_tr_hl=ab" title="Abkhaz">Abkhaz</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=ace&amp;_x_tr_hl=ace" title="Acehnese">Acehnese</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=ach&amp;_x_tr_hl=ach" title="Acholi">Acholi</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=aa&amp;_x_tr_hl=aa" title="Afar">Afar</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=af&amp;_x_tr_hl=af" title="Afrikaans">Afrikaans</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=sq&amp;_x_tr_hl=sq" title="Albanian">Shqip</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=alz&amp;_x_tr_hl=alz" title="Alur">Alur</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=am&amp;_x_tr_hl=am" title="Amharic">አማርኛ</a> &nbsp;·&nbsp; <a href="https://github.com/smire2575-hash/smire2575-hash/blob/main/README.ar.md" title="Arabic">العربية</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=hy&amp;_x_tr_hl=hy" title="Armenian">Հայերեն</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=as&amp;_x_tr_hl=as" title="Assamese">অসমীয়া</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=av&amp;_x_tr_hl=av" title="Avar">Avar</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=awa&amp;_x_tr_hl=awa" title="Awadhi">Awadhi</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=ay&amp;_x_tr_hl=ay" title="Aymara">Aymara</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=az&amp;_x_tr_hl=az" title="Azerbaijani">Azərbaycan</a></p>
 <p align="left"><b>B</b> &nbsp;<a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=ban&amp;_x_tr_hl=ban" title="Balinese">Balinese</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=bal&amp;_x_tr_hl=bal" title="Baluchi">Baluchi</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=bm&amp;_x_tr_hl=bm" title="Bambara">Bamanakan</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=bci&amp;_x_tr_hl=bci" title="Baoulé">Baoulé</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=ba&amp;_x_tr_hl=ba" title="Bashkir">Башҡорт</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=eu&amp;_x_tr_hl=eu" title="Basque">Euskara</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=btx&amp;_x_tr_hl=btx" title="Batak Karo">Batak Karo</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=bts&amp;_x_tr_hl=bts" title="Batak Simalungun">Batak Simalungun</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=bbc&amp;_x_tr_hl=bbc" title="Batak Toba">Batak Toba</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=be&amp;_x_tr_hl=be" title="Belarusian">Беларуская</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=bem&amp;_x_tr_hl=bem" title="Bemba">Ichibemba</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=bn&amp;_x_tr_hl=bn" title="Bengali">বাংলা</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=bew&amp;_x_tr_hl=bew" title="Betawi">Betawi</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=bho&amp;_x_tr_hl=bho" title="Bhojpuri">भोजपुरी</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=bik&amp;_x_tr_hl=bik" title="Bikol">Bikol</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=bs&amp;_x_tr_hl=bs" title="Bosnian">Bosanski</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=br&amp;_x_tr_hl=br" title="Breton">Brezhoneg</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=bg&amp;_x_tr_hl=bg" title="Bulgarian">Български</a> &nbsp;·&nbsp; <a href="https://constractionmanagement-online.translate.goog/saciid/index.html?_x_tr_sl=en&amp;_x_tr_tl=bua&amp;_x_tr_hl=bua" title="Buryat">Буряад</a></p>
@@ -45,9 +45,9 @@
 <a href="https://github.com/smire2575-hash?tab=followers"><img src="https://img.shields.io/github/followers/smire2575-hash?label=Followers&style=flat&logo=github&color=012155" alt="Followers"></a>
 <a href="https://constractionmanagement.online/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fconstractionmanagement.online&label=CMS&up_message=online&down_message=offline&style=flat" alt="CMS website status"></a>
 
-<img src="assets/cms/so/banner.svg" alt="Saciid Mire, horumariye AI oo jooga Muqdisho, Soomaaliya" width="100%">
+<picture><img src="assets/cms/so/banner.svg" alt="Saciid Mire, horumariye AI oo jooga Muqdisho, Soomaaliya" width="100%"></picture>
 
-<img src="assets/cms/so/h-contributions.svg" alt="Waxa aan dhisay" width="100%">
+<picture><img src="assets/cms/so/h-contributions.svg" alt="Waxa aan dhisay" width="100%"></picture>
 
 <a href="https://constractionmanagement.online/"><img src="assets/cms/so/cranes-2.svg" alt="Maamulka dhismaha. Laba wiish oo dejinaya astaanta CMS iyo shaashadda maamulka" width="100%"></a>
 
@@ -63,16 +63,16 @@
 
 > **Shirkaddaada dhismaha oo dhan hal meel ka maamul.** **[Halkan ka bilow](https://constractionmanagement.online/#start)**
 
-<img src="assets/cms/so/h-see-inside.svg" alt="Gudaha ka eeg" width="100%">
+<picture><img src="assets/cms/so/h-see-inside.svg" alt="Gudaha ka eeg" width="100%"></picture>
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/cms/project.jpg" alt="Goobta dhismaha"><br><b>Goobta dhismaha</b><br>Ogow halka uu mashruuc kasta marayo adigoon goobta tagin.</td>
-<td width="50%" valign="top"><img src="assets/cms/accounting.jpg" alt="Xafiiska"><br><b>Xafiiska</b><br>Iibka, qaansheegta iyo xisaabaadka oo isku meel la ah shaqada.</td>
+<td width="50%" valign="top"><picture><img src="assets/cms/project.jpg" alt="Goobta dhismaha"></picture><br><b>Goobta dhismaha</b><br>Ogow halka uu mashruuc kasta marayo adigoon goobta tagin.</td>
+<td width="50%" valign="top"><picture><img src="assets/cms/accounting.jpg" alt="Xafiiska"></picture><br><b>Xafiiska</b><br>Iibka, qaansheegta iyo xisaabaadka oo isku meel la ah shaqada.</td>
 </tr>
 </table>
 
-<img src="assets/cms/so/h-plans.svg" alt="Qorshayaasha iyo qiimaha" width="100%">
+<picture><img src="assets/cms/so/h-plans.svg" alt="Qorshayaasha iyo qiimaha" width="100%"></picture>
 
 | Qorshe | Qiimo | Cidda uu u habboon yahay |
 |---|---|---|
@@ -82,13 +82,13 @@
 
 Qiimuhu waa shirkaddii, doolar Mareykan ah. Waxaad ku bixin kartaa Visa, Mastercard, EVC Plus, ZAAD, Sahal, eDahab ama Premier Wallet.
 
-<img src="assets/cms/so/h-start.svg" alt="Bilow" width="100%">
+<picture><img src="assets/cms/so/h-start.svg" alt="Bilow" width="100%"></picture>
 
 1. **Ka gal** [constractionmanagement.online](https://constractionmanagement.online/#start).
 2. **Dooro qorshe oo lacagta bixi** adigoo adeegsanaya lacagta telefoonka ama kaarka, inta bilood ee aad rabto.
 3. **Shaqada bilow.** Shirkaddaadu way furmaysaa marka lacagta la xaqiijiyo.
 
-<img src="assets/cms/so/h-school.svg" alt="Nidaamka maamulka dugsiyada" width="100%">
+<picture><img src="assets/cms/so/h-school.svg" alt="Nidaamka maamulka dugsiyada" width="100%"></picture>
 
 <div align="center">
 
@@ -108,7 +108,7 @@ Qiimuhu waa shirkaddii, doolar Mareykan ah. Waxaad ku bixin kartaa Visa, Masterc
 | **Waalidka** | Xaadirinta carruurtooda, shaqada guriga, natiijada imtixaannada, jadwalka iyo lacagta dugsiga |
 | **Dhammaan** | Wada-hadal toos ah iyo koox, fariimo cod ah, wicitaanno toos ah iyo ogeysiisyo |
 
-<img src="assets/cms/so/h-about.svg" alt="Aniga" width="100%">
+<picture><img src="assets/cms/so/h-about.svg" alt="Aniga" width="100%"></picture>
 
 Waxaan ahay **Saciid Mire**, **horumariye AI** oo jooga **Muqdisho, Soomaaliya** 🇸🇴. Waxaan dhisaa barnaamijyo web oo casri ah oo sirdoonka macmalka ah (AI) ugu adeega dad dhab ah: dugsiyo, ganacsiyo iyo hal-abuurayaal.
 
@@ -119,9 +119,9 @@ Waxaan ahay **Saciid Mire**, **horumariye AI** oo jooga **Muqdisho, Soomaaliya**
 - 🚀 Mashaariicdayda waxaan online ku shaqaysiiyaa **Railway**
 - 🌱 Mar walba waan baranayaa: AI agents, LLM API-yo iyo tiknoolajiyadda web-ka ee casriga ah
 
-<img src="assets/cms/so/build.svg" alt="Sida aan wax u dhiso: naqshadayn, dhisid, daahfurid. Luqadaha koodhka: JavaScript, PLpgSQL, HTML iyo PHP" width="100%">
+<picture><img src="assets/cms/so/build.svg" alt="Sida aan wax u dhiso: naqshadayn, dhisid, daahfurid. Luqadaha koodhka: JavaScript, PLpgSQL, HTML iyo PHP" width="100%"></picture>
 
-<img src="assets/cms/so/h-stack.svg" alt="Qalabka aan isticmaalo" width="100%">
+<picture><img src="assets/cms/so/h-stack.svg" alt="Qalabka aan isticmaalo" width="100%"></picture>
 
 <div align="center">
 
@@ -157,7 +157,7 @@ Waxaan ahay **Saciid Mire**, **horumariye AI** oo jooga **Muqdisho, Soomaaliya**
 
 </div>
 
-<img src="assets/cms/so/h-projects.svg" alt="Mashaariic kale" width="100%">
+<picture><img src="assets/cms/so/h-projects.svg" alt="Mashaariic kale" width="100%"></picture>
 
 | | Mashruuc | Waa maxay |
 |:-:|---|---|
@@ -165,9 +165,9 @@ Waxaan ahay **Saciid Mire**, **horumariye AI** oo jooga **Muqdisho, Soomaaliya**
 | 🎓 | **[EduSaaS](https://edusaas-school-system-production.up.railway.app/school/dashboard)** · 🌐 Online | Nidaamka maamulka dugsiyo badan: imtixaanno, kediso, xaadirin, casharro, sheeko iyo wicitaan toos ah, maaliyad. Ingiriisi, Soomaali iyo Carabi |
 | 🏗 | **[Construction CMS](https://constractionmanagement.online)** · 🌐 Online | Nidaamka maamulka dhismaha oo 15 qaybood leh: mashaariic, kayd, iib, xisaabaad, koox. Ingiriisi, Soomaali iyo Carabi |
 
-<img src="assets/cms/so/h-activity.svg" alt="Dhaqdhaqaaqayga" width="100%">
+<picture><img src="assets/cms/so/h-activity.svg" alt="Dhaqdhaqaaqayga" width="100%"></picture>
 
-<img src="assets/cms/so/snake.svg" alt="Mas cunaya labajibbaaranayaasha maalmihii aan shaqeeyay, Agoosto ilaa 25 Diseembar 2026" width="100%">
+<picture><img src="assets/cms/so/snake.svg" alt="Mas cunaya labajibbaaranayaasha maalmihii aan shaqeeyay, Agoosto ilaa 25 Diseembar 2026" width="100%"></picture>
 
 <div align="center">
 
