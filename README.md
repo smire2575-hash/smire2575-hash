@@ -47,6 +47,27 @@ Prices are per company, in US dollars. Pay with Visa, Mastercard, EVC Plus, ZAAD
 2. **Choose a plan and pay** by mobile money or card, for as many months as you like.
 3. **Start working.** Your company opens as soon as the payment is confirmed.
 
+<img src="assets/cms/h-school.svg" alt="School management system" width="100%">
+
+<div align="center">
+
+<a href="https://edusaas-school-system-production.up.railway.app/school/dashboard"><img src="assets/cms/school.svg" alt="EduSaaS school management: one platform to run many schools. 4 user roles, 3 languages, 3 question types, 7 days free trial" width="100%"></a>
+
+<a href="https://edusaas-school-system-production.up.railway.app/school/dashboard"><img src="https://img.shields.io/badge/EduSaaS-Open%20the%20system-012155?style=for-the-badge&labelColor=2DD4BF" alt="EduSaaS Open the system"></a>
+
+</div>
+
+**EduSaaS** runs a whole school in one place, and one installation can serve many schools. Each school keeps its own data, logo and colours. In English, Somali and Arabic.
+
+| Who | What they can do |
+|---|---|
+| **School office** | Classes, subjects, timetable, announcements, student invoices and payments, reports to download, and students added from a CSV file |
+| **Teachers** | Publish lessons with files and video, take attendance, make exams and quizzes, and grade students |
+| **Students** | Study lessons, hand in work, take exams with a timer that saves by itself, and see results and report cards |
+| **Everyone** | Direct and group chat, voice messages, live calls and notifications |
+
+> **Nidaamka Maamulka Dugsiyada.** Imtixaannada, xaadirinta, casharrada, natiijooyinka, wada hadalka iyo lacagta ardayda, dhammaan hal meel. Af-Soomaali, Carabi iyo Ingiriisi. **[Halkan ka fur](https://edusaas-school-system-production.up.railway.app/school/dashboard)**
+
 <img src="assets/cms/h-about.svg" alt="About me" width="100%">
 
 I'm **Saciid Mire**, an **AI Developer** from **Mogadishu, Somalia** 🇸🇴. I build smart web applications that put artificial intelligence to work for real people: schools, businesses and creators.
@@ -57,6 +78,8 @@ I'm **Saciid Mire**, an **AI Developer** from **Mogadishu, Somalia** 🇸🇴. I
 - 🌍 I design for **multiple languages**: English, Somali and Arabic (RTL)
 - 🚀 I deploy and run my projects live in the cloud on **Railway**
 - 🌱 Always learning: AI agents, LLM APIs and modern web technology
+
+<img src="assets/cms/build.svg" alt="How I build: design, build, launch. Languages in my public projects: JavaScript, PLpgSQL, HTML and PHP" width="100%">
 
 <img src="assets/cms/h-stack.svg" alt="Tech stack" width="100%">
 
@@ -102,13 +125,9 @@ I'm **Saciid Mire**, an **AI Developer** from **Mogadishu, Somalia** 🇸🇴. I
 | 🎓 | **[EduSaaS](https://edusaas-school-system-production.up.railway.app/school/dashboard)** · 🌐 Live | Multi-school management SaaS: exams, quizzes, attendance, lessons, chat with live calls, finance; English, Somali and Arabic |
 | 🏗️ | **[Construction CMS](https://constractionmanagement.online)** · 🌐 Live | Construction management system with 15 modules: projects, inventory, sales, accounting, team; English, Somali and Arabic |
 
-<img src="assets/cms/h-languages.svg" alt="Languages I use" width="100%">
+<img src="assets/cms/h-activity.svg" alt="My activity" width="100%">
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smire2575-hash&layout=compact&bg_color=012155&title_color=E9C881&icon_color=E9C881&text_color=FFFFFF&hide_border=true" alt="Top languages">
-
-</div>
+<img src="assets/cms/snake.svg" alt="A snake eats the squares of the days I worked, August to 25 December 2026" width="100%">
 
 <div align="center">
 
