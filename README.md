@@ -6,7 +6,7 @@
 
 <img src="assets/cms/header.svg" alt="Saciid Mire, AI Developer in Mogadishu, Somalia. Maker of CMS, the construction management system" width="100%">
 
-<a href="https://constractionmanagement.online/"><img src="assets/cms/system.svg" alt="CMS: run your whole construction company from one place. Projects, planning and surveys, materials, sales, accounting and team" width="100%"></a>
+<a href="https://constractionmanagement.online/"><img src="assets/cms/overview.svg" alt="CMS: run your whole construction company from one place. Projects, planning and surveys, materials, sales, accounting and team" width="100%"></a>
 
 <a href="https://constractionmanagement.online/"><img src="https://img.shields.io/badge/CMS-Open%20the%20website-012155?style=for-the-badge&labelColor=E9C881" alt="CMS Open the website"></a>
 <a href="https://constractionmanagement.online/#plans"><img src="https://img.shields.io/badge/CMS-See%20the%20prices-012155?style=for-the-badge&labelColor=E9C881" alt="CMS See the prices"></a>
@@ -16,7 +16,7 @@
 
 **CMS** keeps projects, materials, sales, invoices and your team's daily work in one place, on your phone and computer. In Somali, Arabic and English.
 
-> 🇸🇴 **Shirkaddaada dhismaha oo dhan hal meel ka maamul.** Mashaariicda, agabka, iibka, qaansheegyada iyo shaqada maalinlaha ah ee kooxdaada, telefoonka iyo kombiyuutarka labadaba. Af-Soomaali, Carabi iyo Ingiriisi. **[Halkan ka bilow](https://constractionmanagement.online/#start)**
+> **Shirkaddaada dhismaha oo dhan hal meel ka maamul.** Mashaariicda, agabka, iibka, qaansheegyada iyo shaqada maalinlaha ah ee kooxdaada, telefoonka iyo kombiyuutarka labadaba. Af-Soomaali, Carabi iyo Ingiriisi. **[Halkan ka bilow](https://constractionmanagement.online/#start)**
 
 <img src="assets/cms/h-see-inside.svg" alt="See inside" width="100%">
 
@@ -98,14 +98,11 @@ I'm **Saciid Mire**, an **AI Developer** from **Mogadishu, Somalia** 🇸🇴. I
 | 🎓 | **[EduSaaS](https://edusaas-school-system-production.up.railway.app/school/dashboard)** · 🌐 Live | Multi-school management SaaS: exams, quizzes, attendance, lessons, chat with live calls, finance; English, Somali and Arabic |
 | 🏗️ | **[Construction CMS](https://github.com/smire2575-hash/construction-cms)** | Construction Management System (ERP) with 24 modules: sales, inventory, accounting, projects, employees; React + Supabase |
 
-<img src="assets/cms/h-stats.svg" alt="GitHub stats" width="100%">
+<img src="assets/cms/h-languages.svg" alt="Languages I use" width="100%">
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=smire2575-hash&show_icons=true&bg_color=012155&title_color=E9C881&icon_color=E9C881&text_color=FFFFFF&hide_border=true&count_private=true" alt="GitHub stats">
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smire2575-hash&layout=compact&bg_color=012155&title_color=E9C881&icon_color=E9C881&text_color=FFFFFF&hide_border=true" alt="Top languages">
-
-<img width="95%" src="https://streak-stats.demolab.com/?user=smire2575-hash&background=012155&ring=E9C881&fire=E9C881&currStreakLabel=E9C881&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=D6E2F3&hide_border=true" alt="GitHub streak">
 
 </div>
 
