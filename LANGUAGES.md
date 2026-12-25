@@ -6,7 +6,7 @@
 
 # Choose your language
 
-اختر لغتك · Dooro luqaddaada · Elige tu idioma · Choisissez votre langue · 选择您的语言 · अपनी भाषा चुनें · Chagua lugha yako
+Dooro luqaddaada · Elige tu idioma · Choisissez votre langue · 选择您的语言 · अपनी भाषा चुनें · Chagua lugha yako · اختر لغتك
 
 </div>
 
