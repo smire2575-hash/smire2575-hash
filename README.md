@@ -8,6 +8,8 @@
 
 <img src="assets/cms/h-contributions.svg" alt="My contributions" width="100%">
 
+<a href="https://constractionmanagement.online/"><img src="assets/cms/cranes.svg" alt="Two tower cranes lower the CMS logo and the dashboard into place. Run your whole construction company from one place" width="100%"></a>
+
 <a href="https://constractionmanagement.online/"><img src="assets/cms/modules.svg" alt="CMS: run your whole construction company from one place. Projects, planning and surveys, materials, sales, accounting and team" width="100%"></a>
 
 <a href="https://constractionmanagement.online/"><img src="https://img.shields.io/badge/CMS-Open%20the%20website-012155?style=for-the-badge&labelColor=E9C881" alt="CMS Open the website"></a>
@@ -23,9 +25,6 @@
 <img src="assets/cms/h-see-inside.svg" alt="See inside" width="100%">
 
 <table>
-<tr>
-<td colspan="2"><img src="assets/cms/dashboard.jpg" alt="The dashboard: active projects, revenue, expenses and charts" width="100%"></td>
-</tr>
 <tr>
 <td width="50%" valign="top"><img src="assets/cms/project.jpg" alt="Projects with their budget and progress"><br><b>On site</b><br>Know where every project stands without driving to it.</td>
 <td width="50%" valign="top"><img src="assets/cms/accounting.jpg" alt="Accounting: invoices, bills and the ledger"><br><b>In the office</b><br>Selling, billing and accounts in the same place as the work.</td>
