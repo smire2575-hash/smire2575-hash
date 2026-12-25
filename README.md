@@ -51,7 +51,7 @@ Prices are per company, in US dollars. Pay with Visa, Mastercard, EVC Plus, ZAAD
 
 <div align="center">
 
-<a href="https://edusaas-school-system-production.up.railway.app/school/dashboard"><img src="assets/cms/school.svg" alt="EduSaaS school management: one platform to run many schools. 4 user roles, 3 languages, 3 question types, 7 days free trial" width="100%"></a>
+<a href="https://edusaas-school-system-production.up.railway.app/school/dashboard"><img src="assets/cms/edusaas.svg" alt="EduSaaS school management: one platform to run many schools. 5 user roles, 3 languages, 3 question types, 7 days free trial" width="100%"></a>
 
 <a href="https://edusaas-school-system-production.up.railway.app/school/dashboard"><img src="https://img.shields.io/badge/EduSaaS-Open%20the%20system-012155?style=for-the-badge&labelColor=2DD4BF" alt="EduSaaS Open the system"></a>
 
@@ -64,6 +64,7 @@ Prices are per company, in US dollars. Pay with Visa, Mastercard, EVC Plus, ZAAD
 | **School office** | Classes, subjects, timetable, announcements, student invoices and payments, reports to download, and students added from a CSV file |
 | **Teachers** | Publish lessons with files and video, take attendance, make exams and quizzes, and grade students |
 | **Students** | Study lessons, hand in work, take exams with a timer that saves by itself, and see results and report cards |
+| **Parents** | Follow their children's attendance, homework, exam results, timetable and school fees |
 | **Everyone** | Direct and group chat, voice messages, live calls and notifications |
 
 > **Nidaamka Maamulka Dugsiyada.** Imtixaannada, xaadirinta, casharrada, natiijooyinka, wada hadalka iyo lacagta ardayda, dhammaan hal meel. Af-Soomaali, Carabi iyo Ingiriisi. **[Halkan ka fur](https://edusaas-school-system-production.up.railway.app/school/dashboard)**
