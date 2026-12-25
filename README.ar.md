@@ -3,8 +3,7 @@
 <picture><img src="assets/cms/lang/invite.svg" alt="Read this page in your language. اقرأ هذه الصفحة بلغتك. Boggan ku aqri luqaddaada" width="380"></picture><br>
 <a href="https://github.com/smire2575-hash"><img src="assets/cms/lang/en.svg" alt="English" height="38"></a>
 <a href="https://github.com/smire2575-hash/smire2575-hash/blob/main/README.ar.md"><img src="assets/cms/lang/ar-on.svg" alt="العربية" height="38"></a>
-<a href="https://github.com/smire2575-hash/smire2575-hash/blob/main/README.so.md"><img src="assets/cms/lang/so.svg" alt="Soomaali" height="38"></a><br>
-<a href="https://github.com/smire2575-hash/smire2575-hash/blob/main/LANGUAGES.md"><img src="assets/cms/lang/all-2.svg" alt="All languages of the world: 249" height="38"></a>
+<a href="https://github.com/smire2575-hash/smire2575-hash/blob/main/README.so.md"><img src="assets/cms/lang/so.svg" alt="Soomaali" height="38"></a>
 
 </div>
 
