@@ -4,9 +4,9 @@
 <a href="https://github.com/smire2575-hash?tab=followers"><img src="https://img.shields.io/github/followers/smire2575-hash?label=Followers&style=flat&logo=github&color=012155" alt="Followers"></a>
 <a href="https://constractionmanagement.online/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fconstractionmanagement.online&label=CMS&up_message=online&down_message=offline&style=flat" alt="CMS website status"></a>
 
-<img src="assets/cms/header.svg" alt="Saciid Mire, AI Developer in Mogadishu, Somalia. Maker of CMS, the construction management system" width="100%">
+<img src="assets/cms/banner.svg" alt="Saciid Mire, AI Developer in Mogadishu, Somalia. Maker of CMS, the construction management system" width="100%">
 
-<a href="https://constractionmanagement.online/"><img src="assets/cms/overview.svg" alt="CMS: run your whole construction company from one place. Projects, planning and surveys, materials, sales, accounting and team" width="100%"></a>
+<a href="https://constractionmanagement.online/"><img src="assets/cms/modules.svg" alt="CMS: run your whole construction company from one place. Projects, planning and surveys, materials, sales, accounting and team" width="100%"></a>
 
 <a href="https://constractionmanagement.online/"><img src="https://img.shields.io/badge/CMS-Open%20the%20website-012155?style=for-the-badge&labelColor=E9C881" alt="CMS Open the website"></a>
 <a href="https://constractionmanagement.online/#plans"><img src="https://img.shields.io/badge/CMS-See%20the%20prices-012155?style=for-the-badge&labelColor=E9C881" alt="CMS See the prices"></a>
@@ -21,6 +21,9 @@
 <img src="assets/cms/h-see-inside.svg" alt="See inside" width="100%">
 
 <table>
+<tr>
+<td colspan="2"><img src="assets/cms/dashboard.jpg" alt="The dashboard: active projects, revenue, expenses and charts" width="100%"></td>
+</tr>
 <tr>
 <td width="50%" valign="top"><img src="assets/cms/project.jpg" alt="Projects with their budget and progress"><br><b>On site</b><br>Know where every project stands without driving to it.</td>
 <td width="50%" valign="top"><img src="assets/cms/accounting.jpg" alt="Accounting: invoices, bills and the ledger"><br><b>In the office</b><br>Selling, billing and accounts in the same place as the work.</td>
