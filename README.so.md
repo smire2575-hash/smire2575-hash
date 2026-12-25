@@ -87,8 +87,6 @@ Waxaan ahay **Saciid Mire**, **horumariye AI** oo jooga **Muqdisho, Soomaaliya**
 - 🚀 Mashaariicdayda waxaan online ku shaqaysiiyaa **Railway**
 - 🌱 Mar walba waan baranayaa: AI agents, LLM API-yo iyo tiknoolajiyadda web-ka ee casriga ah
 
-<picture><img src="assets/cms/so/build.svg" alt="Sida aan wax u dhiso: naqshadayn, dhisid, daahfurid. Luqadaha koodhka: JavaScript, PLpgSQL, HTML iyo PHP" width="100%"></picture>
-
 <picture><img src="assets/cms/so/h-stack.svg" alt="Qalabka aan isticmaalo" width="100%"></picture>
 
 <div align="center">
@@ -136,6 +134,10 @@ Waxaan ahay **Saciid Mire**, **horumariye AI** oo jooga **Muqdisho, Soomaaliya**
 <picture><img src="assets/cms/so/h-activity.svg" alt="Dhaqdhaqaaqayga" width="100%"></picture>
 
 <picture><img src="assets/cms/so/snake.svg" alt="Mas cunaya labajibbaaranayaasha maalmihii aan shaqeeyay, Agoosto ilaa 25 Diseembar 2026" width="100%"></picture>
+
+<picture><img src="assets/cms/so/time.svg" alt="Sida waqtigaygu u baxo: shaqada maalin kasta ee Diseembar 2026, iyo commits-kayga: dhismaha 62%, dugsiga 30%, profile 8%" width="100%"></picture>
+
+<picture><img src="assets/cms/so/numbers.svg" alt="GitHub-kayga oo tirooyin ah, 25 Diseembar 2026: 232 contributions sannadkii u dambeeyay, 5 maalmood oo isku xiga, 52 maalinta ugu badan" width="100%"></picture>
 
 <div align="center">
 
