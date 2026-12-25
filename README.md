@@ -1,15 +1,49 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Saciid Mire — AI Developer" width="100%">
+<img src="https://komarev.com/ghpvc/?username=smire2575-hash&style=flat&color=012155&label=Profile+views" alt="Profile views">
+<a href="https://github.com/smire2575-hash?tab=followers"><img src="https://img.shields.io/github/followers/smire2575-hash?label=Followers&style=flat&logo=github&color=012155" alt="Followers"></a>
+<a href="https://constractionmanagement.online/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fconstractionmanagement.online&label=CMS&up_message=online&down_message=offline&style=flat" alt="CMS website status"></a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-smire2575--hash-181717?style=for-the-badge&logo=github)](https://github.com/smire2575-hash)
-![Profile views](https://komarev.com/ghpvc/?username=smire2575-hash&style=for-the-badge&color=8b5cf6&label=Profile+Views)
+<img src="assets/cms/header.svg" alt="Saciid Mire, AI Developer in Mogadishu, Somalia. Maker of CMS, the construction management system" width="100%">
+
+<a href="https://constractionmanagement.online/"><img src="assets/cms/system.svg" alt="CMS: run your whole construction company from one place. Projects, planning and surveys, materials, sales, accounting and team" width="100%"></a>
+
+<a href="https://constractionmanagement.online/"><img src="https://img.shields.io/badge/CMS-Open%20the%20website-012155?style=for-the-badge&labelColor=E9C881" alt="CMS Open the website"></a>
+<a href="https://constractionmanagement.online/#plans"><img src="https://img.shields.io/badge/CMS-See%20the%20prices-012155?style=for-the-badge&labelColor=E9C881" alt="CMS See the prices"></a>
+<a href="https://constractionmanagement.online/login"><img src="https://img.shields.io/badge/CMS-Company%20login-012155?style=for-the-badge&labelColor=E9C881" alt="CMS Company login"></a>
 
 </div>
 
-<img src="assets/headings/en-01.svg" alt="🤖 About Me" height="76">
+**CMS** keeps projects, materials, sales, invoices and your team's daily work in one place, on your phone and computer. In Somali, Arabic and English.
 
-<img align="right" src="assets/orb.svg" width="220" alt="AI">
+> 🇸🇴 **Shirkaddaada dhismaha oo dhan hal meel ka maamul.** Mashaariicda, agabka, iibka, qaansheegyada iyo shaqada maalinlaha ah ee kooxdaada, telefoonka iyo kombiyuutarka labadaba. Af-Soomaali, Carabi iyo Ingiriisi. **[Halkan ka bilow](https://constractionmanagement.online/#start)**
+
+<img src="assets/cms/h-see-inside.svg" alt="See inside" width="100%">
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/cms/project.jpg" alt="Projects with their budget and progress"><br><b>On site</b><br>Know where every project stands without driving to it.</td>
+<td width="50%" valign="top"><img src="assets/cms/accounting.jpg" alt="Accounting: invoices, bills and the ledger"><br><b>In the office</b><br>Selling, billing and accounts in the same place as the work.</td>
+</tr>
+</table>
+
+<img src="assets/cms/h-plans.svg" alt="Plans and prices" width="100%">
+
+| Plan | Price | Who it is for |
+|---|---|---|
+| **Starter** | **$15** a month | For a small contractor who wants projects, tasks and papers in one place. |
+| **Professional** | **$35** a month | For companies that also buy materials and run several sites. |
+| **Enterprise** | **$60** a month | For companies that also sell and keep their accounts here. |
+
+Prices are per company, in US dollars. Pay with Visa, Mastercard, EVC Plus, ZAAD, Sahal, eDahab or Premier Wallet.
+
+<img src="assets/cms/h-start.svg" alt="Get started" width="100%">
+
+1. **Sign in** at [constractionmanagement.online](https://constractionmanagement.online/#start).
+2. **Choose a plan and pay** by mobile money or card, for as many months as you like.
+3. **Start working.** Your company opens as soon as the payment is confirmed.
+
+<img src="assets/cms/h-about.svg" alt="About me" width="100%">
 
 I'm **Saciid Mire**, an **AI Developer** from **Mogadishu, Somalia** 🇸🇴. I build smart web applications that put artificial intelligence to work for real people: schools, businesses and creators.
 
@@ -20,9 +54,7 @@ I'm **Saciid Mire**, an **AI Developer** from **Mogadishu, Somalia** 🇸🇴. I
 - 🚀 I deploy and run my projects live in the cloud on **Railway**
 - 🌱 Always learning: AI agents, LLM APIs and modern web technology
 
-<br clear="right"/>
-
-<img src="assets/headings/en-02.svg" alt="🛠️ Tech Stack" height="76">
+<img src="assets/cms/h-stack.svg" alt="Tech stack" width="100%">
 
 <div align="center">
 
@@ -58,7 +90,7 @@ I'm **Saciid Mire**, an **AI Developer** from **Mogadishu, Somalia** 🇸🇴. I
 
 </div>
 
-<img src="assets/headings/en-03.svg" alt="🚀 Featured Projects" height="76">
+<img src="assets/cms/h-projects.svg" alt="More projects" width="100%">
 
 | | Project | What it is |
 |:-:|---|---|
@@ -66,25 +98,22 @@ I'm **Saciid Mire**, an **AI Developer** from **Mogadishu, Somalia** 🇸🇴. I
 | 🎓 | **[EduSaaS](https://edusaas-school-system-production.up.railway.app/school/dashboard)** · 🌐 Live | Multi-school management SaaS: exams, quizzes, attendance, lessons, chat with live calls, finance; English, Somali and Arabic |
 | 🏗️ | **[Construction CMS](https://github.com/smire2575-hash/construction-cms)** | Construction Management System (ERP) with 24 modules: sales, inventory, accounting, projects, employees; React + Supabase |
 
-<img src="assets/headings/en-04.svg" alt="📊 GitHub Stats" height="76">
+<img src="assets/cms/h-stats.svg" alt="GitHub stats" width="100%">
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=smire2575-hash&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smire2575-hash&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=smire2575-hash&show_icons=true&bg_color=012155&title_color=E9C881&icon_color=E9C881&text_color=FFFFFF&hide_border=true&count_private=true" alt="GitHub stats">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smire2575-hash&layout=compact&bg_color=012155&title_color=E9C881&icon_color=E9C881&text_color=FFFFFF&hide_border=true" alt="Top languages">
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=smire2575-hash&theme=tokyonight&hide_border=true" alt="GitHub streak">
+<img width="95%" src="https://streak-stats.demolab.com/?user=smire2575-hash&background=012155&ring=E9C881&fire=E9C881&currStreakLabel=E9C881&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=D6E2F3&hide_border=true" alt="GitHub streak">
 
 </div>
-
-<img src="assets/headings/en-05.svg" alt="🤝 Let's Connect" height="76">
 
 <div align="center">
 
 💡 Open to **AI projects**, **web apps** and **collaboration**.
 
-[![GitHub](https://img.shields.io/badge/Follow_me_on_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/smire2575-hash)
-
-<img src="assets/footer.svg" width="100%" alt="">
+<a href="https://constractionmanagement.online/"><img src="https://img.shields.io/badge/CMS-Open%20the%20website-012155?style=for-the-badge&labelColor=E9C881" alt="CMS Open the website"></a>
+<a href="https://github.com/smire2575-hash"><img src="https://img.shields.io/badge/Follow_me_on_GitHub-012155?style=for-the-badge&logo=github" alt="Follow me on GitHub"></a>
 
 </div>
