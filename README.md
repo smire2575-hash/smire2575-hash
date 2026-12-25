@@ -6,6 +6,8 @@
 
 <img src="assets/cms/banner.svg" alt="Saciid Mire, AI Developer in Mogadishu, Somalia. Maker of CMS, the construction management system" width="100%">
 
+<img src="assets/cms/h-contributions.svg" alt="My contributions" width="100%">
+
 <a href="https://constractionmanagement.online/"><img src="assets/cms/modules.svg" alt="CMS: run your whole construction company from one place. Projects, planning and surveys, materials, sales, accounting and team" width="100%"></a>
 
 <a href="https://constractionmanagement.online/"><img src="https://img.shields.io/badge/CMS-Open%20the%20website-012155?style=for-the-badge&labelColor=E9C881" alt="CMS Open the website"></a>
