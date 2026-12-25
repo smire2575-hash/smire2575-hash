@@ -100,7 +100,7 @@ I'm **Saciid Mire**, an **AI Developer** from **Mogadishu, Somalia** 🇸🇴. I
 |:-:|---|---|
 | 🎬 | **[Flow AI Saciid](https://new-google-flow-production.up.railway.app/)** · 🌐 Live | AI video & image studio: write a prompt and generate images with AI, with projects, scene builder, credits and an admin panel |
 | 🎓 | **[EduSaaS](https://edusaas-school-system-production.up.railway.app/school/dashboard)** · 🌐 Live | Multi-school management SaaS: exams, quizzes, attendance, lessons, chat with live calls, finance; English, Somali and Arabic |
-| 🏗️ | **[Construction CMS](https://github.com/smire2575-hash/construction-cms)** | Construction Management System (ERP) with 24 modules: sales, inventory, accounting, projects, employees; React + Supabase |
+| 🏗️ | **[Construction CMS](https://constractionmanagement.online)** · 🌐 Live | Construction management system with 15 modules: projects, inventory, sales, accounting, team; English, Somali and Arabic |
 
 <img src="assets/cms/h-languages.svg" alt="Languages I use" width="100%">
 
